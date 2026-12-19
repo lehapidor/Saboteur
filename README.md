@@ -1,7 +1,8 @@
 # Saboteur
 Scam Line: ! NEW ROLE - SABOTEUR !
 
-<img width="256" height="256" alt="saboteur_icon" src="https://github.com/user-attachments/assets/622585b9-50b0-4127-bf33-a8f0c0a4e463" />
+<img width="256" height="256" alt="saboteur_icon" src="https://github.com/user-attachments/assets/a12a6d9c-f33e-439f-89b6-968ee65194f8" />
+
 
 !!! ADAPTED FOR RUSSIAN AND ENGLISH !!!
 
